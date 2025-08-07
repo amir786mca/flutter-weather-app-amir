@@ -1,16 +1,23 @@
-# myapp
+# 🌦️ Flutter Weather App
 
-A new Flutter project.
+A simple and beautiful Weather Forecast app built with Flutter using the OpenWeatherMap API, Provider for state management, and Lottie animations for visual effects.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Features
 
-A few resources to get you started if this is your first Flutter project:
+- Fetch real-time weather data using OpenWeatherMap API
+- Display temperature, humidity, weather condition
+- Lottie animations for different weather (rain, sun, snow, etc.)
+- State management with Provider
+- Responsive UI for all devices
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🔧 Technologies Used
+
+- Flutter
+- Dart
+- Provider (state management)
+- Lottie (for weather animations)
+- OpenWeatherMap API
